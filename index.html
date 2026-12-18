@@ -444,16 +444,9 @@ html{scroll-behavior:smooth}
 .legal .upd{font-weight:700}
 @media(max-width:30rem){.spec li{grid-template-columns:1fr}.packs b{min-width:3.6rem}.in{padding-block:2.4rem}}
 
-/* Revision pass: no endless loops, flat hero, no stripe on cards.
+/* Revision pass: flat hero, no stripe on cards (animations restored).
    The hero entrance (words, headline, pouches) still plays once. */
 .hero,.hero::after{background:var(--em)!important}
-.script .w{color:var(--gold)!important;background:none!important;-webkit-text-fill-color:currentColor!important;animation-name:wipe!important}
-[dir=rtl] .script .w{animation-name:wipe-rtl!important}
-.logo::after,.lg-wrap::after{display:none!important}
-.fan img:nth-child(1),.hero .fan img:nth-child(1){animation-name:pouch-l!important}
-.fan img:nth-child(2),.hero .fan img:nth-child(2){animation-name:pouch-up!important}
-.fan img:nth-child(3),.hero .fan img:nth-child(3){animation-name:pouch-r!important}
-.shots.seen img{animation:none!important}
 .card{border:1px solid rgba(20,38,31,.22)!important;border-inline-start-width:1px!important}
 .b-chai .shots{margin-inline-start:auto}
 
